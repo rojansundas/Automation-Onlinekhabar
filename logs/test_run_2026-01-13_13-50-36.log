@@ -1,0 +1,6 @@
+2026-01-13 13:50:36 - INFO - Clicked on 'others' successfully.
+2026-01-13 13:50:36 - INFO - ********** 'others' navigation test PASSED **********
+2026-01-13 13:50:38 - INFO - ********** Navigation Bar Test Completed **********
+2026-01-13 13:50:42 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=62068): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/c05b30eb0bfbf7a4d2b4d292b1f07005
+2026-01-13 13:50:46 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=62068): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/c05b30eb0bfbf7a4d2b4d292b1f07005
+2026-01-13 13:50:51 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=62068): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/c05b30eb0bfbf7a4d2b4d292b1f07005

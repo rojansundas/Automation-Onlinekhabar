@@ -1,0 +1,2 @@
+2026-01-14 12:25:41 - INFO - ********** Test_04_Calendar Testing Started **********
+2026-01-14 12:28:30 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)': /session/6d079b38bb58a06171caf815fcbab288

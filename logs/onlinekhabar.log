@@ -1,0 +1,104 @@
+2026-01-12 10:36:20 - INFO - **********Test_01_Admin_Login_Started**********
+2026-01-12 10:36:20 - INFO - **********test_valid_admin_login**********
+2026-01-12 10:36:50 - INFO - **********valid admin login test passed**********
+2026-01-12 10:36:56 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001EA4593C530>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/e885551d34adc5a855b4ae8115da8cfb
+2026-01-12 10:37:00 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001EA4593D4C0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/e885551d34adc5a855b4ae8115da8cfb
+2026-01-12 10:37:04 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001EA4593D7F0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/e885551d34adc5a855b4ae8115da8cfb
+2026-01-12 10:37:10 - INFO - **********Test_01_Admin_Login_Started**********
+2026-01-12 10:37:10 - INFO - **********test_invalid_admin_login**********
+2026-01-12 10:37:31 - INFO - **********invalid admin login test passed**********
+2026-01-12 10:37:37 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001EA4593EA20>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/9bd01026aaf29184ede56d9b7c5a09f5
+2026-01-12 10:37:41 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001EA4593E270>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/9bd01026aaf29184ede56d9b7c5a09f5
+2026-01-12 10:37:45 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001EA4593E5A0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/9bd01026aaf29184ede56d9b7c5a09f5
+2026-01-12 13:30:44 - INFO - **********Test_01_Admin_Login_Started**********
+2026-01-12 13:30:44 - INFO - **********test_valid_admin_login**********
+2026-01-12 13:31:06 - INFO - **********valid admin login test passed**********
+2026-01-12 13:31:12 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000019A2DF24800>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/7a55f0a32e389df739533153ddc8ac63
+2026-01-12 13:31:17 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000019A2DF25880>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/7a55f0a32e389df739533153ddc8ac63
+2026-01-12 13:31:21 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000019A2DF25A30>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/7a55f0a32e389df739533153ddc8ac63
+2026-01-12 13:31:26 - INFO - **********Test_01_Admin_Login_Started**********
+2026-01-12 13:31:26 - INFO - **********test_invalid_admin_login**********
+2026-01-12 13:31:55 - INFO - **********invalid admin login test passed**********
+2026-01-12 13:32:02 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000019A2DF26450>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/ad803a702b2b0e3609fdcdc8cb13a7a8
+2026-01-12 13:32:06 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000019A2DF26810>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/ad803a702b2b0e3609fdcdc8cb13a7a8
+2026-01-12 13:32:10 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000019A2DF26600>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/ad803a702b2b0e3609fdcdc8cb13a7a8
+2026-01-12 13:32:18 - INFO - **********Test_01_Admin_Login_Started**********
+2026-01-12 13:32:18 - INFO - **********test_valid_admin_login**********
+2026-01-12 13:33:05 - INFO - **********valid admin login test passed**********
+2026-01-12 13:33:11 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000025BD073C980>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/9b487167f76e4bae1a3fdf6533f51334
+2026-01-12 13:33:15 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000025BD073C8F0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/9b487167f76e4bae1a3fdf6533f51334
+2026-01-12 13:33:19 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000025BD073DB50>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/9b487167f76e4bae1a3fdf6533f51334
+2026-01-12 13:33:24 - INFO - **********Test_01_Admin_Login_Started**********
+2026-01-12 13:33:24 - INFO - **********test_invalid_admin_login**********
+2026-01-12 13:34:01 - INFO - **********invalid admin login test passed**********
+2026-01-12 13:34:08 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000025BD073EDE0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/ac2cfd3d9e5dc23905422391e6647d81
+2026-01-12 13:34:12 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000025BD073E600>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/ac2cfd3d9e5dc23905422391e6647d81
+2026-01-12 13:34:16 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000025BD073E960>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/ac2cfd3d9e5dc23905422391e6647d81
+2026-01-12 13:37:56 - INFO - **********Test_01_Admin_Login_Started**********
+2026-01-12 13:37:56 - INFO - **********test_valid_admin_login**********
+2026-01-12 13:40:58 - INFO - **********Test_01_Admin_Login_Started**********
+2026-01-12 13:40:58 - INFO - **********test_invalid_admin_login**********
+2026-01-12 13:41:44 - INFO - **********invalid admin login test passed**********
+2026-01-12 13:41:50 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=52929): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/0d4ab9b02948d483a00593d8d821ea7d
+2026-01-12 13:41:54 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=52929): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/0d4ab9b02948d483a00593d8d821ea7d
+2026-01-12 13:41:58 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=52929): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/0d4ab9b02948d483a00593d8d821ea7d
+2026-01-12 13:45:56 - INFO - **********Test_01_Admin_Login_Started**********
+2026-01-12 13:45:56 - INFO - **********test_valid_admin_login**********
+2026-01-12 13:46:34 - INFO - **********valid admin login test passed**********
+2026-01-12 13:46:38 - INFO - **********Test_01_Admin_Login_Started**********
+2026-01-12 13:46:38 - INFO - **********test_invalid_admin_login**********
+2026-01-12 13:47:26 - INFO - **********invalid admin login test passed**********
+2026-01-12 14:39:07 - INFO - **********Test_01_Admin_Login_Started**********
+2026-01-12 14:39:07 - INFO - **********test_valid_admin_login**********
+2026-01-12 14:41:03 - INFO - **********valid admin login test passed**********
+2026-01-12 14:41:07 - INFO - **********Test_01_Admin_Login_Started**********
+2026-01-12 14:41:07 - INFO - **********test_invalid_admin_login**********
+2026-01-12 14:42:22 - INFO - **********invalid admin login test passed**********
+2026-01-12 14:58:11 - INFO - **********Test_01_Admin_Login_Started**********
+2026-01-12 14:58:11 - INFO - **********test_valid_admin_login**********
+2026-01-12 14:58:42 - INFO - **********valid admin login test passed**********
+2026-01-12 14:58:46 - INFO - **********Test_01_Admin_Login_Started**********
+2026-01-12 14:58:46 - INFO - **********test_invalid_admin_login**********
+2026-01-12 14:59:14 - INFO - **********invalid admin login test passed**********
+2026-01-13 10:17:35 - INFO - **********Test_01_Admin_Login_Started**********
+2026-01-13 10:17:35 - INFO - **********test_valid_admin_login**********
+2026-01-13 10:17:55 - INFO - **********valid admin login test passed**********
+2026-01-13 10:17:59 - INFO - **********Test_01_Admin_Login_Started**********
+2026-01-13 10:17:59 - INFO - **********test_invalid_admin_login**********
+2026-01-13 10:18:18 - INFO - **********invalid admin login test passed**********
+2026-01-13 10:18:22 - INFO - ********** Test_02_Search_Functionality Started **********
+2026-01-13 10:29:21 - INFO - **********Test_01_Admin_Login_Started**********
+2026-01-13 10:29:21 - INFO - **********test_valid_admin_login**********
+2026-01-13 10:29:48 - INFO - **********valid admin login test passed**********
+2026-01-13 10:29:51 - INFO - **********Test_01_Admin_Login_Started**********
+2026-01-13 10:29:51 - INFO - **********test_invalid_admin_login**********
+2026-01-13 10:30:11 - INFO - **********invalid admin login test passed**********
+2026-01-13 10:30:15 - INFO - ********** Test_02_Search_Functionality Started **********
+2026-01-13 10:30:39 - INFO - ********** Search functionality test PASSED **********
+2026-01-13 10:30:45 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001826FCBEB40>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/be1a5679b1a009a409cef962c2536404
+2026-01-13 10:30:50 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001826FCBE840>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/be1a5679b1a009a409cef962c2536404
+2026-01-13 10:30:54 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001826FCBE9F0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/be1a5679b1a009a409cef962c2536404
+2026-01-13 11:10:17 - INFO - **********Test_01_Admin_Login_ Testing Started**********
+2026-01-13 11:10:17 - INFO - **********test_valid_admin_login**********
+2026-01-13 11:10:39 - INFO - **********valid admin login test passed**********
+2026-01-13 11:10:43 - INFO - **********Test_01_Admin_Login_Started**********
+2026-01-13 11:10:43 - INFO - **********test_invalid_admin_login**********
+2026-01-13 11:11:03 - INFO - **********invalid admin login test passed**********
+2026-01-13 11:11:06 - INFO - ********** Test_03_Navigation_Bar Testing Started **********
+2026-01-13 11:11:45 - INFO - ********** Test_02_Search_Functionality Testing Started **********
+2026-01-13 11:12:08 - INFO - ********** Search functionality test PASSED **********
+2026-01-13 11:12:14 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=52865): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/2f5d5201a744382bc00ce58251bb128c
+2026-01-13 11:12:18 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=52865): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/2f5d5201a744382bc00ce58251bb128c
+2026-01-13 11:12:22 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=52865): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/2f5d5201a744382bc00ce58251bb128c
+2026-01-13 11:15:16 - INFO - **********Test_01_Admin_Login_ Testing Started**********
+2026-01-13 11:15:16 - INFO - **********test_valid_admin_login**********
+2026-01-13 11:15:39 - INFO - **********valid admin login test passed**********
+2026-01-13 11:15:43 - INFO - **********Test_01_Admin_Login_Started**********
+2026-01-13 11:15:43 - INFO - **********test_invalid_admin_login**********
+2026-01-13 11:16:01 - INFO - **********invalid admin login test passed**********
+2026-01-13 11:16:05 - INFO - ********** Test_03_Navigation_Bar Testing Started **********
+2026-01-13 11:16:51 - INFO - ********** Test_02_Search_Functionality Testing Started **********
+2026-01-13 11:17:14 - ERROR - ********** Search functionality test FAILED **********
+2026-01-13 11:17:20 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000022DF090C890>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/94afd71817c66cfafee804c844ccbfbc
+2026-01-13 11:17:24 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000022DF090CB60>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/94afd71817c66cfafee804c844ccbfbc
+2026-01-13 11:17:28 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000022DF090CD10>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/94afd71817c66cfafee804c844ccbfbc

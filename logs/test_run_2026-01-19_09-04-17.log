@@ -1,0 +1,27 @@
+2026-01-19 09:04:17 - INFO - ********** Test_05_Share Calculator Testing Started **********
+2026-01-19 09:04:31 - ERROR - ********** Share calculator test FAILED ********** Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6c983a545
+	0x7ff6c983a5a0
+	0x7ff6c95e0fed
+	0x7ff6c963c6d2
+	0x7ff6c963c9dc
+	0x7ff6c968d5b7
+	0x7ff6c968a10c
+	0x7ff6c962cedc
+	0x7ff6c962de23
+	0x7ff6c9b18bb0
+	0x7ff6c9b12fbd
+	0x7ff6c9b3420a
+	0x7ff6c9856e15
+	0x7ff6c985f4dc
+	0x7ff6c9843e54
+	0x7ff6c9844006
+	0x7ff6c9829e27
+	0x7ffb1dc7e8d7
+	0x7ffb1ec0c53c
+
+2026-01-19 09:04:37 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000217E5AA35F0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/2f125a8830bc0e8924a92959358c7d45
+2026-01-19 09:04:42 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000217E5AA2900>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/2f125a8830bc0e8924a92959358c7d45
+2026-01-19 09:04:46 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000217E5AA2AB0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/2f125a8830bc0e8924a92959358c7d45

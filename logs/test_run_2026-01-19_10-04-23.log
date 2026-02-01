@@ -1,0 +1,29 @@
+2026-01-19 10:04:23 - INFO - ********** Test_05_Share Page Navigation Testing Started **********
+2026-01-19 10:04:26 - ERROR - ********** Share page navigation test FAILED ********** Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=144.0.7559.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6c983a545
+	0x7ff6c983a5a0
+	0x7ff6c95e0fed
+	0x7ff6c95e8f51
+	0x7ff6c95ec41e
+	0x7ff6c968b51d
+	0x7ff6c9665c9a
+	0x7ff6c968a10c
+	0x7ff6c962cedc
+	0x7ff6c962de23
+	0x7ff6c9b18bb0
+	0x7ff6c9b12fbd
+	0x7ff6c9b3420a
+	0x7ff6c9856e15
+	0x7ff6c985f4dc
+	0x7ff6c9843e54
+	0x7ff6c9844006
+	0x7ff6c9829e27
+	0x7ffb1dc7e8d7
+	0x7ffb1ec0c53c
+
+2026-01-19 10:04:33 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000013DA6EE5EE0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/d0f1c1be11d347be252f1db798a1b406
+2026-01-19 10:04:37 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000013DA6EE73E0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/d0f1c1be11d347be252f1db798a1b406
+2026-01-19 10:04:41 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000013DA6EE79B0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/d0f1c1be11d347be252f1db798a1b406
